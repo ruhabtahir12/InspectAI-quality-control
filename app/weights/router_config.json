@@ -1,0 +1,22 @@
+{
+  "low_quantile": 0.95,
+  "high_quantile": 0.99,
+  "steel_min_confidence": 0.9,
+  "lines": {
+    "bottle": {
+      "low": 0.3065685629844665,
+      "high": 0.42989159822464007,
+      "model": "patchcore_cal_bottle_s42.ckpt"
+    },
+    "screw": {
+      "low": 0.5126574695110321,
+      "high": 0.7198497658967966,
+      "model": "patchcore_cal_screw_s42.ckpt"
+    },
+    "tile": {
+      "low": 0.46314819902181625,
+      "high": 0.5418688625097273,
+      "model": "patchcore_cal_tile_s42.ckpt"
+    }
+  }
+}

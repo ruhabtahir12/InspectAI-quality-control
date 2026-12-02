@@ -1,0 +1,20 @@
+{
+  "bottle": {
+    "threshold": 0.42989159822464007,
+    "quantile": 0.99,
+    "n_calibration": 41,
+    "model": "patchcore_cal_bottle_s42.ckpt"
+  },
+  "screw": {
+    "threshold": 0.7198497658967966,
+    "quantile": 0.99,
+    "n_calibration": 64,
+    "model": "patchcore_cal_screw_s42.ckpt"
+  },
+  "tile": {
+    "threshold": 0.5418688625097273,
+    "quantile": 0.99,
+    "n_calibration": 46,
+    "model": "patchcore_cal_tile_s42.ckpt"
+  }
+}
