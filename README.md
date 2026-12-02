@@ -1,7 +1,7 @@
 # InspectAI: Intelligent Industrial Quality Control
 
 Hexovate Solutions, AI Division. Intern project INSP-TASK-v1.0.
-**Author:** [Your full name] | **Intern ID:** [ID] | **Submitted:** [date]
+
 
 InspectAI looks at a photo of a manufactured item and decides **PASS**, **FAIL** or **REVIEW** (a human should look). It also returns a heatmap showing where the problem is, a 0-100 quality score and a severity band, and it logs every result to a database.
 
