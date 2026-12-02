@@ -1,0 +1,22 @@
+# InspectAI requirements
+# Developed and run on Kaggle (Python 3.13, NVIDIA GPU). Python 3.10+ is required.
+# Only anomalib is pinned, because the notebooks were run on 2.7.0 (one notebook
+# accidentally installed 2.7.1). Pin the others to your own `pip freeze` output
+# if you need an exact reproduction.
+
+anomalib==2.7.0          # PatchCore; brings in lightning and timm
+
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+xgboost                  # severity model comparison
+matplotlib               # heatmap colouring
+Pillow
+
+fastapi                  # /inspect API
+uvicorn
+python-multipart         # needed by FastAPI for file uploads
+
+gradio                   # demo UI
